@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "api libros",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
