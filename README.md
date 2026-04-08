@@ -1,27 +1,44 @@
 # API de Seguimiento de Libros Leídos
 
-## Descripción
+## Descripción del proyecto
 
-Este proyecto consiste en el desarrollo de una API REST para la gestión de libros leídos. Permite registrar, consultar, actualizar y eliminar libros, incorporando validaciones, manejo de errores, documentación automática y pruebas.
+Este proyecto consiste en el desarrollo de una API REST para la gestión de libros leídos. Permite realizar operaciones de creación, consulta, actualización y eliminación de libros, incluyendo validaciones de datos y manejo de errores.
 
-La aplicación ha sido desarrollada utilizando NestJS, TypeORM y PostgreSQL, e incluye pruebas unitarias y de integración con Jest.
-
----
-
-## Tecnologías utilizadas
-
-- NestJS
-- TypeORM
-- PostgreSQL
-- Jest
-- Swagger (OpenAPI)
+La aplicación fue desarrollada con NestJS, TypeORM y PostgreSQL, e incluye documentación con Swagger y pruebas con Jest.
 
 ---
 
-## Instalación
+## Instrucciones de instalación
 
 Clonar el repositorio:
 
 ```bash
 git clone https://github.com/lucybeltran/api-libros.git
 cd api-libros
+
+Instalar dependencias:
+
+npm install
+Cómo ejecutar la aplicación
+
+Ejecutar en modo desarrollo:
+
+npm run start:dev
+
+La API estará disponible en:
+
+http://localhost:3000
+Cómo ejecutar las pruebas
+
+Ejecutar pruebas:
+
+npm run test
+
+Ejecutar cobertura:
+
+npm run test:cov
+URL de documentación Swagger
+
+La documentación de la API está disponible en:
+
+http://localhost:3000/api
